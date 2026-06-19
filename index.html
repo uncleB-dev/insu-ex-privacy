@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Insu-EX 개인정보처리방침</title>
+    <style>
+      :root { --p: #0066ff; --t: #171719; --m: #5a5c63; --line: #e1e2e4; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #f7f7f8; color: var(--t);
+        font-family: -apple-system, BlinkMacSystemFont, system-ui, "Malgun Gothic", "맑은 고딕", sans-serif;
+        line-height: 1.7; }
+      .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 80px; }
+      .card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 32px 28px; }
+      h1 { font-size: 24px; margin: 0 0 4px; }
+      .eff { color: var(--m); font-size: 14px; margin: 0 0 24px; }
+      h2 { font-size: 17px; margin: 28px 0 8px; padding-top: 16px; border-top: 1px solid #f0f0f1; }
+      h2:first-of-type { border-top: 0; padding-top: 0; }
+      p, li { font-size: 15px; color: #2e2f33; }
+      ul { padding-left: 20px; }
+      code { background: #f4f4f5; padding: 1px 6px; border-radius: 6px; font-size: 13px; }
+      .logo { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 20px; }
+      .logo span { width: 26px; height: 26px; border-radius: 8px; background: var(--p); color: #fff;
+        font-weight: 700; font-size: 13px; display: grid; place-items: center; }
+      .logo b { font-size: 16px; }
+      a { color: var(--p); }
+      .foot { color: var(--m); font-size: 13px; margin-top: 28px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="logo"><span>IE</span><b>Insu-EX</b></div>
+      <div class="card">
+        <h1>개인정보처리방침</h1>
+        <p class="eff">시행일: 2026-06-18</p>
+
+        <p>Insu-EX(이하 "본 확장")는 GA 보험설계사를 위한 업무 보조 크롬 확장 프로그램입니다. 본 확장은 <b>사용자가 직접 입력한 정보를 사용자의 브라우저(기기)에만 저장</b>하며, <b>개발사의 서버로 어떠한 정보도 전송하지 않습니다.</b></p>
+
+        <h2>1. 수집·저장하는 정보</h2>
+        <p>사용자가 직접 입력하는 경우에 한해 저장합니다. 자동으로 수집하는 정보는 없습니다.</p>
+        <ul>
+          <li>보험사 로그인 <b>ID</b>, <b>생년월일</b></li>
+          <li>보험사 로그인 <b>비밀번호</b> (이 기기에만 저장)</li>
+          <li>소속지점 담당자 정보(지점명·지점장·매니저·연락처·가입설계동의 FAX·판매코드 등)</li>
+          <li>보험사 정보 보정값(전산·공시실·청구 URL/FAX 등), 사용자 지정 바로가기</li>
+          <li>즐겨찾기, 카드 순서, 화면 설정</li>
+        </ul>
+
+        <h2>2. 저장 위치 및 동기화</h2>
+        <ul>
+          <li><code>chrome.storage.local</code> (이 기기 전용): 비밀번호, 지점 담당자 정보, 보험사 정보 보정값. 동기화되지 않습니다.</li>
+          <li><code>chrome.storage.sync</code> (계정 동기화): 로그인 ID·생년월일, 즐겨찾기, 사용자 링크, 설정. 동일 Google 계정 Chrome 간 Google 인프라로 동기화되며, 개발사는 접근할 수 없습니다.</li>
+          <li><b>비밀번호</b>는 동기화·백업에서 제외되어 입력한 기기에만 저장됩니다.</li>
+        </ul>
+
+        <h2>3. 정보의 전송 및 제3자 제공</h2>
+        <ul>
+          <li>어떠한 정보도 <b>외부 서버로 전송하지 않습니다.</b></li>
+          <li>제3자에게 <b>판매·제공·공유하지 않습니다.</b></li>
+          <li><b>광고 추적·분석 도구·쿠키를 사용하지 않습니다.</b></li>
+        </ul>
+
+        <h2>4. 권한 사용 목적</h2>
+        <ul>
+          <li><code>storage</code>, <code>unlimitedStorage</code>: 입력 정보를 기기에 저장.</li>
+          <li><code>sidePanel</code>: 사이드패널 화면 표시.</li>
+          <li><b>호스트(웹사이트 접근) 권한 없음</b> — 웹페이지 내용을 읽거나 수집하지 않으며, 바로가기는 보험사 사이트를 새 탭으로 열 뿐입니다.</li>
+        </ul>
+
+        <h2>5. 데이터 보관 및 삭제</h2>
+        <ul>
+          <li>관리 페이지에서 언제든지 수정·삭제할 수 있습니다.</li>
+          <li>확장 삭제 시 기기 저장 데이터(local)는 제거됩니다.</li>
+          <li>동기화 데이터(sync)는 Google 계정 동기화 데이터 관리에서 제거할 수 있습니다.</li>
+        </ul>
+
+        <h2>6. 보안 안내</h2>
+        <p>민감정보는 사용자 기기 내에 저장됩니다. 비밀번호는 해당 기기에 평문으로 저장될 수 있으므로 <b>공용 PC에서는 비밀번호를 저장하지 마세요.</b></p>
+
+        <h2>7. 아동의 개인정보</h2>
+        <p>본 확장은 보험설계사 업무용 도구로, 만 14세 미만 아동을 대상으로 하지 않습니다.</p>
+
+        <h2>8. 정책 변경</h2>
+        <p>본 방침이 변경되는 경우 본 페이지를 통해 고지합니다.</p>
+
+        <h2>9. 문의</h2>
+        <p>운영: UncleB Studio<br />이메일: <a href="mailto:mybohumben@gmail.com">mybohumben@gmail.com</a></p>
+
+        <p class="foot">© 2026 UncleB Studio · Insu-EX</p>
+      </div>
+    </div>
+  </body>
+</html>
